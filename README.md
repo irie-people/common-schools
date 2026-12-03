@@ -2,12 +2,13 @@
 
 America's public schools as pies that open into smaller ones: **https://irie-people.github.io/common-schools/**
 
-Four pies to start from, each opening slice by slice into smaller ones:
+Five pies to start from, each opening slice by slice into smaller ones:
 
 - **How they began**: the 48 states of 1922 by the land Congress gave them for their schools, from the Land Ordinance's lot 16 of every township to the four sections of Utah, Arizona and New Mexico, opening into the Census Bureau's divisions, the states and each state's lands by kind; and the laws that began public schools, from Massachusetts Bay's orders of 1642 and 1647 through the first state constitutions to Massachusetts's school attendance act of 1852, word for word.
 - **The buildings**: what America's public school buildings need a year, what districts spend on building and upkeep and how far short they fall, and who pays.
 - **The buses**: who makes the full-size school buses, what Blue Bird's ran on, and who owns the buses.
 - **Church and state**: the Supreme Court's 22 decisions on religion in public schools, by what each did, and where the states' Ten Commandments laws stand.
+- **The school week**: the hours of a school week in grades 1 to 4 in 2007–08, by subject, as teachers reported them to the National Center for Education Statistics' Schools and Staffing Survey, with 1987–88 and 2003–04 as other ways to count it.
 
 Beside each pie a table gives every slice's amount and share, and each card names the source its figures come from.
 
